@@ -65,7 +65,7 @@ function App() {
   // Scramble / Typewriter effect for roles
   const [typedRole, setTypedRole] = useState("");
   useEffect(() => {
-    const roles = ["Senior Flutter Developer", "Mobile Systems Architect", "Cross-Platform Expert"];
+    const roles = ["Flutter Developer", "Mobile App Developer", "Cross-Platform Developer"];
     let currentRoleIdx = 0;
     let currentCharIdx = 0;
     let isDeleting = false;
@@ -237,14 +237,14 @@ function App() {
             <div className="hero-left reveal-left">
               <div className="hero-status">
                 <span className="pulse"></span>
-                Available for Senior Roles &amp; Contracts
+                Available for Opportunities
               </div>
 
-              <p className="hero-eyebrow">// Senior Flutter Developer · United States</p>
+              <p className="hero-eyebrow">// Flutter Developer · Pakistan</p>
 
               <h1>
-                Engineering <span className="gold-text">World-Class</span><br />
-                Mobile Systems
+                Building <span className="gold-text">Cross-Platform</span><br />
+                Mobile Apps
               </h1>
 
               <div className="hero-role-line">
@@ -252,17 +252,17 @@ function App() {
               </div>
 
               <p className="hero-sub">
-                Building highly-optimized, enterprise-ready mobile products for global markets.
+                Flutter Developer focused on clean, maintainable code and delivering efficient Android and iOS applications.
               </p>
 
               <div className="hero-stats">
                 <div className="stat-item">
-                  <span className="stat-number">4+</span>
-                  <span className="stat-label">Production Apps</span>
+                  <span className="stat-number">UI/UX</span>
+                  <span className="stat-label">Responsive</span>
                 </div>
                 <div className="stat-item">
-                  <span className="stat-number">3+</span>
-                  <span className="stat-label">Years Flutter</span>
+                  <span className="stat-number">APIs</span>
+                  <span className="stat-label">Integration</span>
                 </div>
                 <div className="stat-item">
                   <span className="stat-number">100%</span>
@@ -292,19 +292,18 @@ function App() {
                 <div className="terminal-body">
                   <pre>
                     <code>
-<span className="t-cmt">/// Alishba Aleem — Mobile Architect</span><br/>
+<span className="t-cmt">/// Alishba Aleem — Flutter Developer</span><br/>
 <span className="t-kw">class</span> <span className="t-fn">Developer</span> &#123;<br/>
   <span className="t-kw">final</span> String name = <span className="t-str">"Alishba Aleem"</span>;<br/>
-  <span className="t-kw">final</span> String title = <span className="t-str">"Senior Flutter Engineer"</span>;<br/>
+  <span className="t-kw">final</span> String title = <span className="t-str">"Flutter Developer"</span>;<br/>
   <span className="t-kw">final</span> List&lt;String&gt; coreStack = [<br/>
-    <span className="t-str">"Flutter"</span>, <span className="t-str">"Dart"</span>, <span className="t-str">"iOS"</span>, <span className="t-str">"Android"</span>,<br/>
-    <span className="t-str">"BLoC"</span>, <span className="t-str">"GetX"</span>, <span className="t-str">"Firebase"</span>, <span className="t-str">"CI/CD"</span><br/>
+    <span className="t-str">"Flutter"</span>, <span className="t-str">"Dart"</span>, <span className="t-str">"Firebase"</span>, <span className="t-str">"REST APIs"</span>,<br/>
+    <span className="t-str">"Git"</span>, <span className="t-str">"GitHub"</span>, <span className="t-str">"Android"</span>, <span className="t-str">"iOS"</span><br/>
   ];<br/>
-  <span className="t-kw">final</span> bool openForContracts = <span className="t-kw">true</span>;<br/>
-  <span className="t-kw">final</span> double satisfactionRate = <span className="t-num">1.0</span>;<br/>
+  <span className="t-kw">final</span> bool openForOpportunities = <span className="t-kw">true</span>;<br/>
 <br/>
   <span className="t-kw">void</span> <span className="t-fn">buildApplication</span>() &#123;<br/>
-    <span className="t-fn">print</span>(<span className="t-str">"Shipping pixel-perfect layouts at 60fps..."</span>);<br/>
+    <span className="t-fn">print</span>(<span className="t-str">"Building responsive cross-platform apps..."</span>);<br/>
   &#125;<br/>
 &#125;
                     </code>
@@ -342,46 +341,42 @@ function App() {
             {/* Left column */}
             <div className="about-left reveal-left">
               <span className="section-label">// Professional Overview</span>
-              <h2 className="section-title left">Where <span className="gold-text">Precision</span> Meets <span className="gold-text">Performance</span>.</h2>
+              <h2 className="section-title left">Passionate <span className="gold-text">Flutter</span> Developer.</h2>
               <div className="section-divider left"></div>
 
-              <h3>Senior Flutter &amp; <span>Mobile Systems Engineer</span></h3>
+              <h3>Flutter &amp; <span>Mobile Developer</span></h3>
 
               <div className="about-text-wrapper">
                 <p>
-                  I am <strong>Alishba Aleem</strong>, a Senior Flutter Developer specializing in building
-                  enterprise-grade, cross-platform mobile applications for iOS and Android. With deep expertise
-                  in <strong>Dart, Flutter, and high-performance system design</strong>, I deliver
-                  scale-ready products that exceed client expectations.
+                  I am <strong>Alishba Aleem</strong>, a Flutter Developer with experience in building cross-platform mobile applications using Flutter and Dart. I am skilled in developing responsive user interfaces, integrating REST APIs, and implementing Firebase services.
                 </p>
                 <p>
-                  My engineering philosophy is rooted in <strong>clean code architectures, testability, and
-                  responsive UX patterns</strong>. From handling reactive state with BLoC or GetX to designing customized rendering pipelines and configuring robust CI/CD, I own the entire engineering pipeline.
+                  My focus is on writing <strong>clean, maintainable code</strong> and solving complex problems while delivering efficient Android and iOS applications.
                 </p>
               </div>
 
               <div className="skills-tags">
                 <span>Flutter &amp; Dart</span>
-                <span>BLoC Pattern</span>
-                <span>GetX Architecture</span>
-                <span>Firebase Ecosystem</span>
-                <span>RESTful APIs Ingestion</span>
-                <span>Clean Architecture</span>
-                <span>iOS &amp; Android Native Integration</span>
+                <span>Responsive UI</span>
+                <span>API Integration</span>
+                <span>Firebase Services</span>
+                <span>State Management</span>
+                <span>Git &amp; GitHub</span>
+                <span>Problem Solving</span>
               </div>
 
               <div className="about-highlights">
                 <div className="highlight-item">
-                  <i className="fas fa-cubes"></i>
-                  <span>Modular Clean Architecture &amp; SOLID Principles</span>
+                  <i className="fas fa-mobile-alt"></i>
+                  <span>Cross-Platform Android &amp; iOS Apps</span>
                 </div>
                 <div className="highlight-item">
-                  <i className="fas fa-rocket"></i>
-                  <span>App Store &amp; Google Play Store Publishing</span>
+                  <i className="fas fa-code"></i>
+                  <span>Clean &amp; Maintainable Code</span>
                 </div>
                 <div className="highlight-item">
-                  <i className="fas fa-shield-alt"></i>
-                  <span>Enterprise Security Protocols &amp; Secure Storage</span>
+                  <i className="fas fa-server"></i>
+                  <span>REST APIs &amp; Firebase Integration</span>
                 </div>
               </div>
             </div>
@@ -389,24 +384,24 @@ function App() {
             {/* Right column — metric cards */}
             <div className="about-right reveal-right">
               <div className="metric-card">
-                <span className="metric-value">4+</span>
-                <span className="metric-label">Apps Shipped</span>
+                <span className="metric-value">Flutter</span>
+                <span className="metric-label">Mobile Development</span>
               </div>
               <div className="metric-card">
-                <span className="metric-value">3+</span>
-                <span className="metric-label">Years Experience</span>
+                <span className="metric-value">Dart</span>
+                <span className="metric-label">Programming</span>
               </div>
               <div className="metric-card">
-                <span className="metric-value">60fps</span>
-                <span className="metric-label">Fluent UI Performance</span>
+                <span className="metric-value">Firebase</span>
+                <span className="metric-label">Backend Services</span>
               </div>
               <div className="metric-card">
-                <span className="metric-value">100%</span>
-                <span className="metric-label">Cross-Platform Delivery</span>
+                <span className="metric-value">UI/UX</span>
+                <span className="metric-label">Responsive Design</span>
               </div>
               <div className="metric-card featured">
-                <span className="metric-value" style={{ fontSize: '1.75rem' }}>Enterprise Standard</span>
-                <span className="metric-label">Structured and robust components optimized for scalability &amp; zero regression</span>
+                <span className="metric-value" style={{ fontSize: '1.75rem' }}>Problem Solver</span>
+                <span className="metric-label">Focused on delivering efficient Android and iOS applications</span>
               </div>
             </div>
 
@@ -427,15 +422,13 @@ function App() {
               <div className="skill-cat-icon">
                 <i className="fas fa-mobile-alt"></i>
               </div>
-              <h3 className="skill-cat-title">Mobile Engineering</h3>
+              <h3 className="skill-cat-title">Mobile Development</h3>
               <div className="skill-pills">
-                <span className="skill-pill">Flutter SDK</span>
-                <span className="skill-pill">Dart Language</span>
-                <span className="skill-pill">iOS Platform</span>
-                <span className="skill-pill">Android Platform</span>
-                <span className="skill-pill">BLoC Pattern</span>
-                <span className="skill-pill">GetX State</span>
-                <span className="skill-pill">Custom Canvas</span>
+                <span className="skill-pill">Flutter</span>
+                <span className="skill-pill">Dart</span>
+                <span className="skill-pill">Android Apps</span>
+                <span className="skill-pill">iOS Apps</span>
+                <span className="skill-pill">Responsive UI</span>
               </div>
             </div>
 
@@ -444,32 +437,28 @@ function App() {
               <div className="skill-cat-icon">
                 <i className="fas fa-server"></i>
               </div>
-              <h3 className="skill-cat-title">Backend &amp; Infrastructure</h3>
+              <h3 className="skill-cat-title">Backend &amp; Services</h3>
               <div className="skill-pills">
-                <span className="skill-pill">Firebase Auth</span>
-                <span className="skill-pill">Cloud Firestore</span>
-                <span className="skill-pill">RESTful APIs</span>
-                <span className="skill-pill">JSON Ingestion</span>
-                <span className="skill-pill">GitHub Actions</span>
-                <span className="skill-pill">Fastlane CI</span>
-                <span className="skill-pill">Docker Core</span>
+                <span className="skill-pill">API Integration</span>
+                <span className="skill-pill">Firebase</span>
+                <span className="skill-pill">REST APIs</span>
               </div>
             </div>
 
             {/* Category 3 */}
             <div className="skill-category reveal">
               <div className="skill-cat-icon">
-                <i className="fas fa-code"></i>
+                <i className="fas fa-tools"></i>
               </div>
-              <h3 className="skill-cat-title">Architecture &amp; Best Practices</h3>
+              <h3 className="skill-cat-title">Development Tools</h3>
               <div className="skill-pills">
-                <span className="skill-pill">Clean Architecture</span>
-                <span className="skill-pill">SOLID Principles</span>
-                <span className="skill-pill">Design Patterns</span>
-                <span className="skill-pill">TDD / Unit Tests</span>
-                <span className="skill-pill">Git / Version Control</span>
-                <span className="skill-pill">CI/CD Automation</span>
-                <span className="skill-pill">UI Systems</span>
+                <span className="skill-pill">State Management</span>
+                <span className="skill-pill">Debugging</span>
+                <span className="skill-pill">Problem Solving</span>
+                <span className="skill-pill">Git</span>
+                <span className="skill-pill">GitHub</span>
+                <span className="skill-pill">Version Control</span>
+                <span className="skill-pill">Testing</span>
               </div>
             </div>
           </div>
@@ -491,20 +480,18 @@ function App() {
               <div className="timeline-content">
                 <div className="exp-header">
                   <div>
-                    <h3>Lead Brand Ambassador</h3>
-                    <h4>Aptech Metro Star Gate · Karachi, PK</h4>
+                    <h3>Teaching Assistant</h3>
+                    <h4>Aptech</h4>
                   </div>
-                  <span className="exp-date">Jan 2026 – Present</span>
+                  <span className="exp-date">Jan 2025 – Present</span>
                 </div>
                 <ul className="exp-bullets">
-                  <li>Designed and executed digital marketing roadmaps that substantially increased student conversion rates.</li>
-                  <li>Conducted weekly educational tech seminars on mobile application architectures and the future of Flutter.</li>
-                  <li>Bridged the gap between professional technical skills and target audiences at regional events.</li>
+                  <li>Supported instructors during programming and software development classes.</li>
                 </ul>
                 <div className="exp-tags">
-                  <span>Leadership</span>
-                  <span>Marketing Strategy</span>
-                  <span>Tech Seminars</span>
+                  <span>Mentoring</span>
+                  <span>Programming</span>
+                  <span>Software Development</span>
                 </div>
               </div>
             </div>
@@ -515,23 +502,39 @@ function App() {
               <div className="timeline-content">
                 <div className="exp-header">
                   <div>
-                    <h3>Senior Flutter Developer</h3>
-                    <h4>Independent Contractor · Remote (US Clients)</h4>
+                    <h3>Lab Assistant</h3>
+                    <h4>Happy Time School System</h4>
                   </div>
-                  <span className="exp-date">2023 – Present</span>
+                  <span className="exp-date">Sep 2025 – Dec 2025</span>
                 </div>
                 <ul className="exp-bullets">
-                  <li>Architected and deployed 4+ full-scale Flutter mobile applications on Apple App Store &amp; Google Play Store.</li>
-                  <li>Developed dynamic user interfaces utilizing custom painter and high-fps animation components.</li>
-                  <li>Optimized performance pipelines by profiling memory leaks, rendering delays, and data serialization bottlenecks.</li>
-                  <li>Integrated complex backend structures including OAuth, real-time sync databases, and multi-tenant logic.</li>
+                  <li>Assisted students in computer lab activities and supported teachers with technical tasks.</li>
                 </ul>
                 <div className="exp-tags">
-                  <span>Flutter</span>
-                  <span>Dart</span>
-                  <span>State Management</span>
-                  <span>CI/CD</span>
-                  <span>API Integration</span>
+                  <span>Technical Support</span>
+                  <span>Lab Activities</span>
+                </div>
+              </div>
+            </div>
+
+            {/* Timeline Item 3 */}
+            <div className="timeline-item reveal">
+              <div className="timeline-dot"></div>
+              <div className="timeline-content">
+                <div className="exp-header">
+                  <div>
+                    <h3>Education</h3>
+                    <h4>Various Institutions</h4>
+                  </div>
+                </div>
+                <ul className="exp-bullets">
+                  <li><strong>Higher Diploma in Software Engineering</strong> — Aptech Pakistan (2023–2025)</li>
+                  <li><strong>Sindh Board of Technical Education (SBTE)</strong> (2025–2026)</li>
+                  <li><strong>Matriculation</strong> — Falcon House Grammar School, Karachi (2022)</li>
+                </ul>
+                <div className="exp-tags">
+                  <span>Software Engineering</span>
+                  <span>Computer Science</span>
                 </div>
               </div>
             </div>
@@ -594,10 +597,10 @@ function App() {
 
             <div className="contact-details reveal-left">
               <span className="section-label">// Inquiries</span>
-              <h2 className="section-title left">Start an Enterprise<br />Collaboration<span style={{ color: 'var(--gold)' }}>.</span></h2>
+              <h2 className="section-title left">Get in Touch<span style={{ color: 'var(--gold)' }}>.</span></h2>
               <div className="section-divider left"></div>
               <p>
-                Ready to take your mobile product to the next level? Get in touch to discuss senior opportunities, contract consulting, or custom architecture implementation.
+                Ready to take your mobile product to the next level? Get in touch to discuss opportunities and mobile app development.
               </p>
 
               <div className="info-list">
@@ -612,26 +615,26 @@ function App() {
                 </div>
                 <div className="info-item">
                   <div className="info-icon">
-                    <i className="fas fa-map-marker-alt"></i>
+                    <i className="fas fa-phone"></i>
                   </div>
                   <div>
-                    <label>Location</label>
-                    <span>Karachi, Pakistan · Open to Remote (US timezones)</span>
+                    <label>Phone</label>
+                    <a href="tel:+923120347329">+92 312 0347329</a>
                   </div>
                 </div>
                 <div className="info-item">
                   <div className="info-icon">
-                    <i className="fas fa-business-time"></i>
+                    <i className="fas fa-map-marker-alt"></i>
                   </div>
                   <div>
-                    <label>Availability</label>
-                    <span>Full-time contract roles &amp; consulting</span>
+                    <label>Location</label>
+                    <span>Karachi, Pakistan</span>
                   </div>
                 </div>
               </div>
 
               <div className="social-links">
-                <a href="https://linkedin.com/in/alishba-aleem-flutter-developer-details-skills" title="LinkedIn" target="_blank" rel="noopener noreferrer">
+                <a href="https://linkedin.com/in/alishba-aleem-flutter-developer" title="LinkedIn" target="_blank" rel="noopener noreferrer">
                   <i className="fab fa-linkedin-in"></i>
                 </a>
                 <a href="https://github.com/Alyshbaaleem" title="GitHub" target="_blank" rel="noopener noreferrer">
